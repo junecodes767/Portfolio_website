@@ -97,10 +97,10 @@
               <div class="portfolio-content h-100">
                 <img src="static/img/portfolio/portfolio-1.webp" class="img-fluid" alt="">
                 <div class="portfolio-info">
-                  <h4>App 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <h4>Title colum coming soon enough/h4>
+                  <p>{{project.short_description}}</p>
                   <a href="static/img/portfolio/portfolio-1.webp" title="App 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                  <a href="{{url_for('portfolio_details',id = project.id )}}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
